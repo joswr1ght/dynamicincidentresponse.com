@@ -84,5 +84,6 @@ Joshua Wright is a senior instructor and author at the SANS Institute, teaching 
 - Chapter listing: https://dynamicincidentresponse.com/chapters.html
 - Read complete book: https://dl.dynamicincidentresponse.com/book/dynamicir.html
 - Download PDF: https://dl.dynamicincidentresponse.com/dynamicir.pdf
+- Ask the book (Gemini Notebook): https://dynamicincidentresponse.com/notebook
 - Step-by-step checklists: https://dynamicincidentresponse.com/resources.html
 - Errata: https://dynamicincidentresponse.com/errata.html
